@@ -1,0 +1,24 @@
+
+<img width="328" height="245" alt="acquisition-device-add" src="https://github.com/user-attachments/assets/d871e82f-b910-4ce7-a8b3-44d7e6c674d1" />
+<img width="1917" height="908" alt="forwarding-rtu-09" src="https://github.com/user-attachments/assets/f109747f-8ad5-4e56-8336-b73046a4fda5" />
+<img width="1908" height="899" alt="forwarding-rtu-10" src="https://github.com/user-attachments/assets/f785a2fc-a8a9-43cf-9723-b8bb475116eb" />
+<img width="1908" height="901" alt="model-config" src="https://github.com/user-attachments/assets/fa04728b-455d-437f-8da7-7483275a7f3e" />
+<img width="1910" height="903" alt="strategy-config-01" src="https://github.com/user-attachments/assets/9c712dc1-4548-43e8-804c-fcd028cc77c0" />
+<img width="1914" height="901" alt="strategy-config-02" src="https://github.com/user-attachments/assets/1156c98d-6cbd-417b-b023-9bcd3bc59edd" />
+<img width="328" height="245" alt="acquisition-device-add" src="https://github.com/user-attachments/assets/3bec0451-90b1-4a33-8daa-8f3d9c2cb34b" />
+<img width="1662" height="896" alt="acquisition-protocol-config" src="https://github.com/user-attachments/assets/325a25e4-fa48-4153-bf73-729189276453" />
+<img width="326" height="265" alt="acquisition-rtu-add" src="https://github.com/user-attachments/assets/3c2808b6-c879-4283-9229-c619402624f6" />
+<img width="1913" height="911" alt="acquisition-rtu-points" src="https://github.com/user-attachments/assets/2ab04073-2dec-403f-a261-c2dcb474c73b" />
+<img width="475" height="566" alt="channel-message-detail" src="https://github.com/user-attachments/assets/521b2c0d-e1ce-4166-8899-fc90f2a82aad" />
+<img width="1902" height="891" alt="channel-message-listener" src="https://github.com/user-attachments/assets/d7289443-734e-46c5-83dd-e0f562adb172" />
+<img width="1901" height="910" alt="dashboard-overview" src="https://github.com/user-attachments/assets/76ebf5d4-06d4-456d-9500-12b4d26e791e" />
+<img width="1903" height="905" alt="data-collection-overview" src="https://github.com/user-attachments/assets/f0867f6c-5374-4e08-8ff2-9d66afe1e30a" />
+<img width="1674" height="888" alt="device_monitor" src="https://github.com/user-attachments/assets/6f9b61f3-b497-44c6-85ec-020199e9069f" />
+<img width="1911" height="912" alt="display-config" src="https://github.com/user-attachments/assets/3abbb589-7ab0-480e-8de1-e45f2cdd9474" />
+<img width="1677" height="365" alt="forwarding-rtu-01" src="https://github.com/user-attachments/assets/b6e3575e-388b-4ba0-b488-adca010ecce0" />
+<img width="1910" height="905" alt="forwarding-rtu-02" src="https://github.com/user-attachments/assets/a9c18eb1-2432-438e-8bc0-d15ea9ec3737" />
+<img width="1911" height="913" alt="forwarding-rtu-03" src="https://github.com/user-attachments/assets/12f13bbb-3962-4388-827d-8e407a9b1d02" />
+<img width="1918" height="908" alt="forwarding-rtu-04" src="https://github.com/user-attachments/assets/af45a77c-75fb-458b-8a66-70d938ac0eb0" />
+<img width="1440" height="907" alt="forwarding-rtu-05" src="https://github.com/user-attachments/assets/a84e4007-dfbb-4b61-9b05-2372ed168138" />
+<img width="1917" height="912" alt="forwarding-rtu-06" src="https://github.com/user-attachments/assets/f1e43920-e6fd-43a7-96c2-11d8ddd4c5cb" />
+<img width="1910" height="902" alt="forwarding-rtu-07" src="https://github.com/user-attachments/assets/74ded71a-4b20-4111-95ac-c1736c13ede0" />
